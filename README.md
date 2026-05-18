@@ -10,7 +10,7 @@ Remember to have **Node.js** installed.
 ### Output Methods
 - db
 - sql
-- json
+- js
 
 ### Usage Example
 Example: `node index.js --path "C:\Program Files (x86)\Rockstar Games\GTA San Andreas" --output sql`
