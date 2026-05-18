@@ -1,0 +1,12 @@
+{
+  "name": "gta-sa-data-exporter",
+  "version": "1.0.0",
+  "description": "Export all your Grand Theft Auto San Andreas objects to a database.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.12.0"
+  }
+}
